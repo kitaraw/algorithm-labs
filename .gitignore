@@ -1,0 +1,13 @@
+# MATLAB / GNU Octave generated files
+*.asv
+*.autosave
+*.mat
+*.fig
+*.slxc
+*.m~
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
