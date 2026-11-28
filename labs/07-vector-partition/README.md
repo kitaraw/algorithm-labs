@@ -10,7 +10,7 @@
 
 ```matlab
 [left, right, difference] = balanced_partition_difference([8 7 6 5 4 3]);
+partition_demo
 ```
 
 ![Иллюстрация разбиения вектора](docs/images/partition-illustration.png)
-
