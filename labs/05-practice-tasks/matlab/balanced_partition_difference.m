@@ -1,6 +1,6 @@
 function [left, right, difference] = balanced_partition_difference(values)
 % BALANCED_PARTITION_DIFFERENCE Greedily split values into two near-equal sums.
-validateattributes(values, {'numeric'}, {'vector', 'real', 'finite'});
+validateattributes(values, {'numeric'}, {'vector', 'real', 'finite', 'nonnegative'});
 values = sort(values(:).', 'descend');
 left = zeros(1, 0); right = zeros(1, 0); left_sum = 0; right_sum = 0;
 for value = values
@@ -12,4 +12,3 @@ for value = values
 end
 difference = abs(left_sum - right_sum);
 end
-

@@ -2,6 +2,10 @@ function [selected, total_weight] = kruskal_mst(edges, vertex_count)
 % KRUSKAL_MST Return a minimum spanning tree from [from to weight] edges.
 validateattributes(edges, {'numeric'}, {'2d', 'ncols', 3}, mfilename, 'edges');
 validateattributes(vertex_count, {'numeric'}, {'scalar', 'integer', 'positive'});
+if any(edges(:, 1) < 1 | edges(:, 1) > vertex_count | ...
+        edges(:, 2) < 1 | edges(:, 2) > vertex_count)
+    error('kruskal:InvalidVertex', 'Edge endpoints must be in the graph.');
+end
 [~, order] = sort(edges(:, 3));
 edges = edges(order, :);
 parent = 1:vertex_count;
@@ -38,4 +42,3 @@ end
         end
     end
 end
-

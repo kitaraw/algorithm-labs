@@ -10,7 +10,7 @@ This section contains compact standalone exercises that were mixed into the orig
 
 - `fibonacci_iterative.m` — линейное время и O(1) дополнительной памяти;
 - `magic_square.m` — нечётный порядок, порядок 4k и порядок 4k+2;
-- `balanced_partition_difference.m` — жадное разбиение по убыванию, удобное для демонстрации, но не гарантирующее глобальный оптимум для произвольных вещественных весов.
+- `balanced_partition_difference.m` — жадное разбиение неотрицательных весов по убыванию; удобно для демонстрации, но не гарантирует глобальный оптимум.
 
 ```matlab
 cd('labs/05-practice-tasks/matlab');
@@ -18,4 +18,3 @@ run_demo
 ```
 
 ![График из работы по сравнению алгоритмов](docs/images/practice-plot.png)
-

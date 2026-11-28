@@ -3,6 +3,10 @@ function [distance, predecessor, paths, has_negative_cycle] = bellman_ford(edges
 validateattributes(edges, {'numeric'}, {'2d', 'ncols', 3}, mfilename, 'edges');
 validateattributes(vertex_count, {'numeric'}, {'scalar', 'integer', 'positive'});
 validateattributes(source, {'numeric'}, {'scalar', 'integer', '>=', 1, '<=', vertex_count});
+if any(edges(:, 1) < 1 | edges(:, 1) > vertex_count | ...
+        edges(:, 2) < 1 | edges(:, 2) > vertex_count)
+    error('bellman:InvalidVertex', 'Edge endpoints must be in the graph.');
+end
 distance = inf(1, vertex_count);
 predecessor = zeros(1, vertex_count);
 distance(source) = 0;
@@ -39,4 +43,3 @@ if ~has_negative_cycle
     end
 end
 end
-
