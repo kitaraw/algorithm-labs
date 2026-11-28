@@ -12,7 +12,7 @@ out = merge_two(left, right);
 end
 
 function out = merge_two(left, right)
-out = zeros(1, numel(left) + numel(right), 'like', [left right]);
+out = zeros(1, numel(left) + numel(right));
 i = 1; j = 1; k = 1;
 while i <= numel(left) && j <= numel(right)
     if left(i) <= right(j)
@@ -25,4 +25,3 @@ end
 if i <= numel(left), out(k:end) = left(i:end); end
 if j <= numel(right), out(k:end) = right(j:end); end
 end
-
