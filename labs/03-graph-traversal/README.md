@@ -13,12 +13,11 @@ The lab builds predecessor trees with BFS and DFS and finds connected components
 - `connected_components.m` — серия обходов по непосещённым вершинам, O(|V|+|E|);
 - `connected_components.cpp` — тот же алгоритм для формата `n m`, затем `m` пар рёбер.
 
-Пути недостижимых вершин возвращаются пустыми ячейками, а не фиктивной последовательностью из самой вершины. Это исправляет неоднозначность исходного отчёта.
+Пути недостижимых вершин возвращаются пустыми ячейками, а не фиктивной последовательностью из самой вершины. Такое поведение однозначно для дальнейшего использования результата.
 
 ```matlab
 cd('labs/03-graph-traversal/matlab');
 run_demo
 ```
 
-![Граф из отчёта о компонентах связности](docs/images/connected-components-graph.png)
-
+![Пошаговая визуализация поиска в ширину](docs/images/connected-components-graph.png)

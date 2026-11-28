@@ -23,5 +23,4 @@ run_demo
 
 ![Схема связного списка](docs/images/linked-list.png)
 
-![Схема двусвязного/кольцевого списка из учебного отчёта](docs/images/circular-list.png)
-
+![Схема кольцевого списка](docs/images/circular-list.png)
